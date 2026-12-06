@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TPS7B8250QDGNRQ1") (type "KiCad") (uri "${KIPRJMOD}/Symbols/TPS7B8250QDGNRQ1.kicad_sym") (options "") (descr ""))
+	(lib (name "ADS1262IPWR") (type "KiCad") (uri "${KIPRJMOD}/Symbols/ADS1262IPWR.kicad_sym") (options "") (descr ""))
+)
