@@ -806,6 +806,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1297,7 +1463,7 @@
 	)
 	(text_box "Connect between pin 6 (AVDD) and 7 (AVSS)"
 		(exclude_from_sim no)
-		(at 169.672 55.626 0)
+		(at 173.482 51.6398 0)
 		(size 16.51 10.0822)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1378,6 +1544,12 @@
 		(uuid "e3b04232-d65e-4cfa-b3b2-ea04012d810f")
 	)
 	(junction
+		(at 154.94 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0113731b-002b-4cd6-9821-dc83342a439e")
+	)
+	(junction
 		(at 46.99 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1388,6 +1560,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0b0b32fc-be7b-4029-ba87-05d35b4ae011")
+	)
+	(junction
+		(at 154.94 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d184697-6ab7-4ebc-be61-ad281c8b12be")
 	)
 	(junction
 		(at 46.99 55.88)
@@ -1563,6 +1741,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 57.15) (xy 167.64 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12e6d824-be27-490f-9958-2da9197fa93a")
+	)
+	(wire
+		(pts
 			(xy 46.99 45.72) (xy 46.99 48.26)
 		)
 		(stroke
@@ -1623,6 +1811,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 57.15) (xy 167.64 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a16f32e-2327-48bd-b95c-17f1b3855199")
+	)
+	(wire
+		(pts
 			(xy 46.99 53.34) (xy 46.99 55.88)
 		)
 		(stroke
@@ -1630,16 +1828,6 @@
 			(type default)
 		)
 		(uuid "2bd4670c-f266-40cd-9288-74b174120ce8")
-	)
-	(wire
-		(pts
-			(xy 158.75 66.04) (xy 158.75 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d666d55-557e-42ab-9081-ba7a75ba4b15")
 	)
 	(wire
 		(pts
@@ -1670,6 +1858,16 @@
 			(type default)
 		)
 		(uuid "343883f5-5522-4661-a561-1fddd37c02f7")
+	)
+	(wire
+		(pts
+			(xy 154.94 57.15) (xy 154.94 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37d443fe-e814-4c9d-9b5f-4f8e48f0ee31")
 	)
 	(wire
 		(pts
@@ -1823,6 +2021,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 68.58) (xy 154.94 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aad651a-f269-4646-b1d0-b5cb5ae591c6")
+	)
+	(wire
+		(pts
 			(xy 106.68 66.04) (xy 114.3 66.04)
 		)
 		(stroke
@@ -1853,7 +2061,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 55.88) (xy 158.75 58.42)
+			(xy 154.94 55.88) (xy 154.94 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1880,6 +2088,16 @@
 			(type default)
 		)
 		(uuid "8798780e-bca4-4755-bd56-228cccee70d5")
+	)
+	(wire
+		(pts
+			(xy 154.94 66.04) (xy 154.94 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "895e1ee9-dc9f-4e83-8aa6-ebf10949cf81")
 	)
 	(wire
 		(pts
@@ -2013,6 +2231,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 68.58) (xy 154.94 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aea9ce51-fe19-482d-962a-eee983dc3b42")
+	)
+	(wire
+		(pts
 			(xy 36.83 167.64) (xy 41.91 167.64)
 		)
 		(stroke
@@ -2070,6 +2298,16 @@
 			(type default)
 		)
 		(uuid "d45f603c-f41a-421f-8030-f5496549161e")
+	)
+	(wire
+		(pts
+			(xy 167.64 66.04) (xy 167.64 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4ea27ac-074e-4b90-bf93-ddbb9eeab122")
 	)
 	(wire
 		(pts
@@ -2695,7 +2933,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 158.75 69.85 180)
+		(at 154.94 69.85 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2705,7 +2943,7 @@
 		(dnp no)
 		(uuid "14b88f2d-b566-4510-8336-d6bec9f2c33d")
 		(property "Reference" "#PWR054"
-			(at 158.75 66.04 0)
+			(at 154.94 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2716,7 +2954,7 @@
 			)
 		)
 		(property "Value" "-2V5_A"
-			(at 153.924 72.136 0)
+			(at 150.114 72.136 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2726,7 +2964,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 158.75 69.85 0)
+			(at 154.94 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2737,7 +2975,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 69.85 0)
+			(at 154.94 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2748,7 +2986,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 158.75 69.85 0)
+			(at 154.94 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4041,6 +4279,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Zener")
+		(at 167.64 62.23 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8696d1a9-17a6-4f6b-88df-4a288c117ea1")
+		(property "Reference" "D3"
+			(at 170.18 60.9599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BZT52H-A6V2-QX"
+			(at 170.18 63.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 167.64 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 167.64 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1640677b-cc1d-4163-9b36-490443d4192d")
+		)
+		(pin "1"
+			(uuid "43bdec6e-548f-43dc-a763-6f01ec8fa4db")
+		)
+		(instances
+			(project "KOL_Current_Sensor_PCB"
+				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 106.68 55.88 0)
 		(unit 1)
@@ -4966,7 +5286,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 158.75 62.23 0)
+		(at 154.94 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4977,7 +5297,7 @@
 		(fields_autoplaced yes)
 		(uuid "c3829eef-2cec-488d-ad06-8d5d3fc30da4")
 		(property "Reference" "C19"
-			(at 162.56 60.9599 0)
+			(at 158.75 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4988,7 +5308,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 162.56 63.4999 0)
+			(at 158.75 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4999,7 +5319,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 159.7152 66.04 0)
+			(at 155.9052 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5010,7 +5330,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 62.23 0)
+			(at 154.94 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5021,7 +5341,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 158.75 62.23 0)
+			(at 154.94 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5602,7 +5922,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 158.75 55.88 0)
+		(at 154.94 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5612,7 +5932,7 @@
 		(dnp no)
 		(uuid "e5e12fc0-9437-4f9e-8e6c-52fd14f02d41")
 		(property "Reference" "#PWR053"
-			(at 158.75 59.69 0)
+			(at 154.94 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5623,7 +5943,7 @@
 			)
 		)
 		(property "Value" "+2V5_A"
-			(at 163.576 53.594 0)
+			(at 159.766 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5633,7 +5953,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 158.75 55.88 0)
+			(at 154.94 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5644,7 +5964,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 55.88 0)
+			(at 154.94 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5655,7 +5975,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 158.75 55.88 0)
+			(at 154.94 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
