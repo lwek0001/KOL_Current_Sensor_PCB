@@ -5,8 +5,8 @@ Sensor accompanying the Key Off Logger
 
 ### Current Measurement
 - 32-bit precision current measurement using the ADS1262 ADC
-- External 0.2 mΩ four-terminal Kelvin shunt
-- Current measurement range of 0–50 A with a target resolution of 5 mA or better
+- External 0.2 mΩ four-terminal Kelvin shunt (subject to change)
+- Target resolution of 5 mA or better
 - Ability to withstand engine cranking currents > 250 A for short durations
 - Bidirectional current measurement
 - Programmable gain and sampling rate
