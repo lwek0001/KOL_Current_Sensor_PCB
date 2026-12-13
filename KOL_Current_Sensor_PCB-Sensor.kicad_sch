@@ -1523,6 +1523,27 @@
 		)
 		(uuid "df5b0898-d7f0-41df-b85b-8ddfb398fe02")
 	)
+	(text_box "Note R7 and R8 will not limit the current enough for ADC protection (for example if one of the shunt output wires are connected to 12V). R7 and R8 need to be as low as possible to reduce resistance noise and the effect of leakage current from the ADC"
+		(exclude_from_sim no)
+		(at 98.552 110.7713 0)
+		(size 38.608 18.2607)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 215 249 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "e0d61f77-ae74-4389-aec0-059f8fa0f030")
+	)
 	(text_box "ADC SPI + STM32 INTERFACE"
 		(exclude_from_sim no)
 		(at 14.986 137.668 0)
@@ -3727,7 +3748,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 39.6286 110.5273 0)
+		(at 39.37 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3738,7 +3759,7 @@
 		(fields_autoplaced yes)
 		(uuid "645cf4e8-efa8-4478-92ca-13d7c8c708d7")
 		(property "Reference" "#PWR067"
-			(at 39.6286 116.8773 0)
+			(at 39.37 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3749,7 +3770,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 39.6286 115.6073 0)
+			(at 39.37 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3759,7 +3780,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 39.6286 110.5273 0)
+			(at 39.37 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3770,7 +3791,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.6286 110.5273 0)
+			(at 39.37 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3781,7 +3802,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 39.6286 110.5273 0)
+			(at 39.37 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6228,6 +6249,52 @@
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR050")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 167.386)
+		(size 38.1 17.526)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bfa9a295-be27-4961-b835-596b5bf84a00")
+		(property "Sheetname" "KOL_Current_Sensor_PCB-Micro"
+			(at 127 166.6744 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "KOL_Current_Sensor_PCB-Micro.kicad_sch"
+			(at 127 185.4966 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "KOL_Current_Sensor_PCB"
+				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
+					(page "3")
 				)
 			)
 		)
