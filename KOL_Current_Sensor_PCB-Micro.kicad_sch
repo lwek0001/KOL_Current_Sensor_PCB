@@ -1273,7 +1273,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31e2adcb-3d5e-4bd9-ba86-8dc5eb50659f")
-		(property "Reference" "U7"
+		(property "Reference" "U1"
 			(at 74.5333 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1476,7 +1476,7 @@
 		(instances
 			(project "KOL_Current_Sensor_PCB"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48/bfa9a295-be27-4961-b835-596b5bf84a00"
-					(reference "U7")
+					(reference "U1")
 					(unit 1)
 				)
 			)
