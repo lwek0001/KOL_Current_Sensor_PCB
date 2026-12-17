@@ -27,5 +27,5 @@ Sensor accompanying the Key Off Logger
 - Galvanically isolated CAN communication
 
 ### PCB Design
-- Four-layer PCB with a dedicated ground plane
+- Four layer PCB with a dedicated ground plane
 - Separated analogue and digital component placement
