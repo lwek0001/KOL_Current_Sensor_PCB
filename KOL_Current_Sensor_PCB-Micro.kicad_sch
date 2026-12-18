@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "28554f8e-f159-4635-a25d-b1f5d27a7960")
+	(uuid "58cfabcb-f703-4587-b901-1f13bc786e40")
 	(paper "A4")
 	(lib_symbols
 		(symbol "MCU_ST_STM32L4:STM32L452CETx"
@@ -1712,242 +1712,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Microcontroller\n"
-		(exclude_from_sim no)
-		(at 24.384 14.732 0)
-		(effects
-			(font
-				(size 2.032 2.032)
-				(thickness 0.4064)
-				(bold yes)
-			)
-		)
-		(uuid "63c096e5-8c40-45fa-88ec-83963c894d46")
-	)
-	(symbol
-		(lib_id "MCU_ST_STM32L4:STM32L452CETx")
-		(at 69.85 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "31e2adcb-3d5e-4bd9-ba86-8dc5eb50659f")
-		(property "Reference" "U1"
-			(at 74.5333 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "STM32L452CETx"
-			(at 74.5333 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_QFP:LQFP-48_7x7mm_P0.5mm"
-			(at 57.15 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32l452ce.pdf"
-			(at 69.85 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 512KB flash, 160KB RAM, 80 MHz, 1.71-3.6V, 38 GPIO, LQFP48"
-			(at 69.85 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "8c1ee23c-a86b-48ba-ac0a-9b2532e0e7c8")
-		)
-		(pin "15"
-			(uuid "ca8fde3a-f11e-4a4c-a7b3-f64c9aad932a")
-		)
-		(pin "16"
-			(uuid "2e48f608-6cc6-4c39-b005-da22f9e2156f")
-		)
-		(pin "10"
-			(uuid "6f283327-e82b-4153-9321-a8c020dc0e92")
-		)
-		(pin "18"
-			(uuid "baebfcae-d33e-4aa4-ba49-bd4eb8ef132c")
-		)
-		(pin "2"
-			(uuid "1b3bfe5d-ad0b-47f8-87d1-54de15644559")
-		)
-		(pin "6"
-			(uuid "a19b37b2-e9e1-40e8-ae92-69f29bb1e6c9")
-		)
-		(pin "11"
-			(uuid "3866f3ce-894e-4487-8a36-b43da03b83fa")
-		)
-		(pin "17"
-			(uuid "cf7f57a9-4a0c-42fd-aa10-df179e45fc41")
-		)
-		(pin "13"
-			(uuid "a6d68373-eac8-4cbc-a163-fdea16bb05c3")
-		)
-		(pin "9"
-			(uuid "784b983d-ac5e-4b5e-815c-b5099985b097")
-		)
-		(pin "14"
-			(uuid "f5189ade-8123-4050-a381-84394861a879")
-		)
-		(pin "12"
-			(uuid "eec452fc-acee-4f57-b998-2d0f9095c02e")
-		)
-		(pin "5"
-			(uuid "e59ec992-8c87-4597-bab1-9cce5bbe80cc")
-		)
-		(pin "1"
-			(uuid "d301bb36-3f48-44c1-98e4-2f8e85d6af07")
-		)
-		(pin "7"
-			(uuid "a5f2bb8c-20b2-4697-b67c-0731466a1d4a")
-		)
-		(pin "8"
-			(uuid "b972ec60-8400-4c26-accd-bc9b25b0aaba")
-		)
-		(pin "3"
-			(uuid "e749f2d5-cf55-4d64-a090-4bb8cb143985")
-		)
-		(pin "23"
-			(uuid "d9a6068e-c7bf-465a-bb4e-60fa8f1c543e")
-		)
-		(pin "48"
-			(uuid "091f5c0d-5665-4216-ba91-fc18adcab067")
-		)
-		(pin "44"
-			(uuid "f5eace9b-2ff3-4147-bdd7-c96e1245e5b1")
-		)
-		(pin "47"
-			(uuid "0dda0b24-94d6-4061-a867-5e2c32736a54")
-		)
-		(pin "29"
-			(uuid "ff71142f-f16c-45db-a867-ce85fa43edde")
-		)
-		(pin "38"
-			(uuid "e4059306-0eff-41ba-a07b-28e0a537133b")
-		)
-		(pin "20"
-			(uuid "c37d8230-acd0-4c4b-b048-8de576dccc7f")
-		)
-		(pin "40"
-			(uuid "62d03001-0a11-493f-9061-db4ae45d8304")
-		)
-		(pin "39"
-			(uuid "a0c1adc8-c5fb-49e4-8513-5331ff371d2a")
-		)
-		(pin "30"
-			(uuid "af473ea3-4049-4afb-9c5a-c90d74a7933f")
-		)
-		(pin "32"
-			(uuid "f2374547-2e48-4453-b1c7-a00df836e272")
-		)
-		(pin "24"
-			(uuid "cb2e480a-7cb7-45cb-80cd-9fb7bb831817")
-		)
-		(pin "27"
-			(uuid "99585d80-81b5-4265-809c-8889881bd8ef")
-		)
-		(pin "43"
-			(uuid "5fcdd7b5-7fa9-499a-b0ef-15dbff3ba55f")
-		)
-		(pin "45"
-			(uuid "4ca3789a-9545-493b-8687-6108b25f818a")
-		)
-		(pin "22"
-			(uuid "39f19f09-6f4e-4e1d-a70f-515d1d7c9d6e")
-		)
-		(pin "31"
-			(uuid "93fee3bf-b50a-43a8-b9d6-7f039f59be1e")
-		)
-		(pin "33"
-			(uuid "f978027b-be18-4054-8b7c-6dca2a56568e")
-		)
-		(pin "37"
-			(uuid "a55d7012-7f41-4be6-bbea-419cee79fde2")
-		)
-		(pin "36"
-			(uuid "7dde2529-8ae4-43f5-be47-67cc7cf08f6b")
-		)
-		(pin "35"
-			(uuid "d4dfe320-d564-419d-8f23-1e54fe37b42b")
-		)
-		(pin "34"
-			(uuid "9ed05920-e923-4a56-84ec-9d3d2e6505cb")
-		)
-		(pin "28"
-			(uuid "cfa572f1-4ba9-483c-86aa-0ad2f3c369ff")
-		)
-		(pin "26"
-			(uuid "d719f3b6-853e-4efc-80ae-645c85cbe35d")
-		)
-		(pin "21"
-			(uuid "aa21068b-4421-4add-a450-369decc71944")
-		)
-		(pin "25"
-			(uuid "b878f21a-a2ae-461a-b24c-5101d24fd301")
-		)
-		(pin "19"
-			(uuid "d11bd023-3f45-4209-9d6e-cd6e2483ec9f")
-		)
-		(pin "42"
-			(uuid "f1d5c6c6-a7e3-46a1-b459-686ce0688dc1")
-		)
-		(pin "41"
-			(uuid "731339be-49fb-46c0-9e23-f607b16e55f5")
-		)
-		(pin "46"
-			(uuid "fed8ee92-dc0c-4db1-83d1-6029924e8bc3")
-		)
-		(instances
-			(project "KOL_Current_Sensor_PCB"
-				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48/bfa9a295-be27-4961-b835-596b5bf84a00"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 162.56 67.31 0)
+		(at 153.67 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1956,9 +1723,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a7b94230-1659-4019-a790-f9a9b18f6ef0")
+		(uuid "a58b8fee-7955-4227-b1b2-5c8a5b62a749")
 		(property "Reference" "D4"
-			(at 164.2111 59.69 0)
+			(at 155.3211 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1969,7 +1736,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 164.2111 62.23 0)
+			(at 155.3211 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1980,7 +1747,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 163.83 73.66 0)
+			(at 154.94 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1993,7 +1760,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-			(at 163.83 75.565 0)
+			(at 154.94 79.375 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2005,7 +1772,7 @@
 			)
 		)
 		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at 162.56 67.31 0)
+			(at 153.67 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2016,27 +1783,248 @@
 			)
 		)
 		(pin "5"
-			(uuid "3577d1d1-fd5a-4abf-be03-b5cf8e21f282")
+			(uuid "398f6038-d8c2-4f18-9bc2-312eb432b9b8")
 		)
 		(pin "2"
-			(uuid "b81174a7-ad0b-4d64-b381-8c3e4dac7af2")
+			(uuid "91db7cf2-5b6f-48dd-9bd0-42ea4aebeaab")
 		)
 		(pin "3"
-			(uuid "fb349c38-94f5-469b-80fb-781686126ce0")
+			(uuid "38e18379-876b-484f-83ec-4d2aef3dc741")
 		)
 		(pin "1"
-			(uuid "0d041377-6530-4c02-a298-c47ba98408c7")
+			(uuid "be48122a-b89d-43f1-b47e-3eeb128373fe")
 		)
 		(pin "4"
-			(uuid "39988a5f-8549-41ad-a597-1d4fdb9e6150")
+			(uuid "fb1424bc-8a94-4617-b692-d6cad14a33a1")
 		)
 		(pin "6"
-			(uuid "d1ddc2ff-f5fc-4ef9-8f49-c088163838a0")
+			(uuid "2fb0e92f-089f-4547-96de-4fe8f3904632")
 		)
 		(instances
 			(project "KOL_Current_Sensor_PCB"
-				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48/bfa9a295-be27-4961-b835-596b5bf84a00"
+				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/4bff2199-8245-4b72-ae2f-b9497a7976b7"
 					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MCU_ST_STM32L4:STM32L452CETx")
+		(at 60.96 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c61dd030-64e6-4984-995e-5277ef14aca3")
+		(property "Reference" "U1"
+			(at 65.6433 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "STM32L452CETx"
+			(at 65.6433 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_QFP:LQFP-48_7x7mm_P0.5mm"
+			(at 48.26 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32l452ce.pdf"
+			(at 60.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 512KB flash, 160KB RAM, 80 MHz, 1.71-3.6V, 38 GPIO, LQFP48"
+			(at 60.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "b9ef25ed-d7e1-4e26-8843-b4bc52587b3b")
+		)
+		(pin "15"
+			(uuid "0982bc1b-a6d5-497e-99d2-f2a02b34984a")
+		)
+		(pin "16"
+			(uuid "64b37276-6c51-4f52-a9a3-693b44ef47b2")
+		)
+		(pin "10"
+			(uuid "c9cd4652-e279-4667-839f-d5459c6a432e")
+		)
+		(pin "18"
+			(uuid "bf58f067-b8f6-4aee-bb61-e7ca3798952d")
+		)
+		(pin "2"
+			(uuid "ce86955b-fd28-44f2-924f-e5e9a69372f9")
+		)
+		(pin "6"
+			(uuid "333f8d63-29dc-4ae4-869a-052fdb2ea742")
+		)
+		(pin "11"
+			(uuid "261c0663-eac7-4df1-9b90-05524b4adc9f")
+		)
+		(pin "17"
+			(uuid "d99319ca-a4c8-4fa1-8f99-ea5d2035b8be")
+		)
+		(pin "13"
+			(uuid "40054603-1b7a-4bc0-b650-3021e69f3981")
+		)
+		(pin "9"
+			(uuid "f5edf0e8-cae8-4e65-879c-601fee26baf7")
+		)
+		(pin "14"
+			(uuid "365f9cc7-8dc6-4e1b-bbb2-21e9d35b4b1a")
+		)
+		(pin "12"
+			(uuid "7439c89f-1b31-4d41-87c4-0e07bee034d3")
+		)
+		(pin "5"
+			(uuid "0b6dd3b3-c882-4f94-8c3f-dfc4cdb8598d")
+		)
+		(pin "1"
+			(uuid "19ea2f5e-fae2-4580-b395-079c12794d93")
+		)
+		(pin "7"
+			(uuid "5ed6af5c-eb65-4e22-bd9b-733320fa10d3")
+		)
+		(pin "8"
+			(uuid "8538e294-ecf6-42f2-afcd-32317d57cda9")
+		)
+		(pin "3"
+			(uuid "50ee0c92-1c86-46ea-9549-fb71acb14a05")
+		)
+		(pin "23"
+			(uuid "ff6e7790-e410-46fe-a4a5-fe3a342f9f41")
+		)
+		(pin "48"
+			(uuid "c306866a-f6c2-4264-9b2f-1a30e8dac757")
+		)
+		(pin "44"
+			(uuid "9aa1ccee-7db8-4d58-b6d8-74f8a74c46e6")
+		)
+		(pin "47"
+			(uuid "8aa28f89-cf98-481a-bf3f-5a3c54bd55bb")
+		)
+		(pin "29"
+			(uuid "4d1ec961-8cb5-4942-ad76-a50606e8fda4")
+		)
+		(pin "38"
+			(uuid "a647fcb0-6f1a-4dd6-bead-d917ecfb5cf1")
+		)
+		(pin "20"
+			(uuid "c3e4eead-4d6a-46f8-8bda-32d51da8c811")
+		)
+		(pin "40"
+			(uuid "0233281e-c523-41f1-a3ec-e29610edec74")
+		)
+		(pin "39"
+			(uuid "1e5e6b03-04af-4611-a749-1a139e854114")
+		)
+		(pin "30"
+			(uuid "19b53549-6369-45dc-acb6-b7ec90b89562")
+		)
+		(pin "32"
+			(uuid "28d970a6-6721-47a0-a97f-67db06936252")
+		)
+		(pin "24"
+			(uuid "fbc457dd-88d1-40ea-854d-7411f1a4f5e0")
+		)
+		(pin "27"
+			(uuid "bc936dd8-53cd-41a4-8ab7-215e225ae799")
+		)
+		(pin "43"
+			(uuid "0a603e38-9117-4561-aaed-d58ada469c9d")
+		)
+		(pin "45"
+			(uuid "2c13db9e-a7b5-42a1-8f91-4d60e8b1468b")
+		)
+		(pin "22"
+			(uuid "d442bdb8-4985-4fd7-a7bd-1025d4525076")
+		)
+		(pin "31"
+			(uuid "cf0e1d05-bdcf-492c-a891-0e4ce7c37903")
+		)
+		(pin "33"
+			(uuid "92f83e39-368a-4885-be86-78d60198afaf")
+		)
+		(pin "37"
+			(uuid "308eff93-5a0b-4938-bc6b-38bcabe1bd14")
+		)
+		(pin "36"
+			(uuid "ddc3a1e6-45b4-4957-b0d1-bac94760f84e")
+		)
+		(pin "35"
+			(uuid "5e42bd30-7a35-47c1-95ed-eaa51fe8658d")
+		)
+		(pin "34"
+			(uuid "6a0354f5-fc38-49c9-9187-66cd8b67b75b")
+		)
+		(pin "28"
+			(uuid "5f75619f-741d-4c0d-a686-83746cebb9c1")
+		)
+		(pin "26"
+			(uuid "a3f89dd9-e2d8-46c8-ab6f-eedf21295d3a")
+		)
+		(pin "21"
+			(uuid "55cfd512-e62b-412f-951d-a49a5c30a450")
+		)
+		(pin "25"
+			(uuid "9b3f4eae-2606-4b05-a116-6c2828a6b597")
+		)
+		(pin "19"
+			(uuid "a0b61af7-a9e8-4733-ad8c-026844f3413d")
+		)
+		(pin "42"
+			(uuid "ad9527d6-84cd-47b9-afdb-82de49e93106")
+		)
+		(pin "41"
+			(uuid "306aed5b-797d-4f15-96d6-e52ea9eb9c4d")
+		)
+		(pin "46"
+			(uuid "f1322ea4-e99d-4147-8a94-285517fbd349")
+		)
+		(instances
+			(project "KOL_Current_Sensor_PCB"
+				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/4bff2199-8245-4b72-ae2f-b9497a7976b7"
+					(reference "U1")
 					(unit 1)
 				)
 			)

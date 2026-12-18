@@ -661,7 +661,7 @@
         "uuid": "ed582d4e-dc19-4c54-a4b8-6b49d19e89c6"
       }
     ],
-    "used_designators": "U1-7,#PWR1-99,D1-3,F1,C1-39,J1-2,R1-23,PS1,FB1,L1",
+    "used_designators": "U1-10,#PWR1-110,D1-3,D5,F1,C1-45,J1-2,R1-27,PS1,FB1,L1",
     "variants": []
   },
   "sheets": [
@@ -674,7 +674,7 @@
       "KOL_Current_Sensor_PCB-Sensor"
     ],
     [
-      "bfa9a295-be27-4961-b835-596b5bf84a00",
+      "4bff2199-8245-4b72-ae2f-b9497a7976b7",
       "KOL_Current_Sensor_PCB-Micro"
     ]
   ],
